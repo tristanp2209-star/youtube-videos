@@ -34,3 +34,8 @@
 | --- | --- | --- |
 | 001 | Game features that began as mistakes | Space Invaders speed-up, Street Fighter 2 combos, GTA police, Minecraft Creeper |
 | 001b | Doodle remake of 001 | Same as 001 |
+
+## Editing the owner's own clips
+- `tools/setup-listen.sh` once, then `.cache/venv/bin/python tools/listen.py <clip> <output folder>` writes `words.json` (each word with start and end), `transcript.txt` and `captions.srt`. English only, runs on this machine, sends the audio nowhere.
+- Keep raw clips and transcripts out of this public repository. Commit only a finished video the owner has approved.
+- It misses quiet or shouted words and mixes up game names. Ask the owner to check captions. Friends' voices are transcribed too, without saying who is speaking.
