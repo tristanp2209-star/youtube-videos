@@ -7,5 +7,5 @@ B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
 [ -s $C/voices.bin ] || curl -sfL --retry 3 -o $C/voices.bin $B/voices-v1.0.bin &
 { [ -x $C/venv/bin/python ] || python3 -m venv $C/venv; $C/venv/bin/pip install -q --disable-pip-version-check kokoro-onnx soundfile; } &
 for j in $(jobs -p); do wait $j; done
-if [ ! -s $C/ps.woff2 ] || [ ! -s $C/lg.woff2 ]; then cd $C; for f in press-start-2p:ps luckiest-guy:lg; do t=$(npm pack --silent @fontsource/${f%:*}); mkdir -p f_${f#*:}; tar xzf $t -C f_${f#*:}; cp f_${f#*:}/package/files/*-latin-400-normal.woff2 ${f#*:}.woff2; done; fi
+if [ ! -s $C/ps.woff2 ] || [ ! -s $C/ph.woff2 ]; then cd $C; for f in press-start-2p:ps luckiest-guy:lg permanent-marker:mk patrick-hand:ph; do t=$(npm pack --silent @fontsource/${f%:*}); mkdir -p f_${f#*:}; tar xzf $t -C f_${f#*:}; cp f_${f#*:}/package/files/*-latin-400-normal.woff2 ${f#*:}.woff2; done; fi
 echo ready

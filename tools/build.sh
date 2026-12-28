@@ -2,8 +2,8 @@
 # build.sh <episode-name> [preview]   preview = voice + contact sheet only
 set -euo pipefail
 cd "$(dirname "$0")/.."; R=$PWD; E=$R/episodes/$1; W=$R/.cache/work/$1; P=$R/.cache/venv/bin/python
-mkdir -p $W; cp $E/script.json $E/scene.js tools/engine.js .cache/*.woff2 $W/
-echo '<!DOCTYPE html><meta charset=utf8><style>@font-face{font-family:L;src:url(lg.woff2)}@font-face{font-family:S;src:url(ps.woff2)}*{margin:0}body{width:1080px;height:1920px;overflow:hidden}canvas{display:block}</style><canvas id=c width=1080 height=1920></canvas><script src=engine.js></script><script src=scene.js></script>' > $W/index.html
+mkdir -p $W; cp $E/script.json $E/scene.js tools/engine.js tools/doodle.js .cache/*.woff2 $W/
+echo '<!DOCTYPE html><meta charset=utf8><style>@font-face{font-family:L;src:url(lg.woff2)}@font-face{font-family:S;src:url(ps.woff2)}@font-face{font-family:M;src:url(mk.woff2)}@font-face{font-family:P;src:url(ph.woff2)}*{margin:0}body{width:1080px;height:1920px;overflow:hidden}canvas{display:block}</style><canvas id=c width=1080 height=1920></canvas><script src=engine.js></script><script src=doodle.js></script><script src=scene.js></script>' > $W/index.html
 $P tools/voice.py .cache $W
 if [ "${2:-}" = preview ]; then rm -f $W/s*.jpg; node tools/render.js $W $(python3 -c "import json;print(','.join(['0.03']+[str(l['end']-.1) for l in json.load(open('$W/tl.json'))['lines']]))"); ffmpeg -y -loglevel error -i $W/s%02d.jpg -vf scale=320:-1,tile=8x3 -frames:v 1 $W/sheet.jpg; echo $W/sheet.jpg; exit; fi
 $P tools/music.py $W; node tools/render.js $W

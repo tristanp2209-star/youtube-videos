@@ -11,6 +11,11 @@
 - Every fact confirmed in at least two independent sources. Drop what cannot be confirmed.
 - Nothing unsuitable for a general audience, no claims about private people, no copied footage, music or art.
 
+## Style (channel owner's request)
+- Keep topics varied: different games, eras and formats (myths, records, secrets, how things work, history).
+- Keep a little of the notebook doodle look in every episode: one or two `'paper'` scenes, usually the hook or the ending, or doodle accents such as the stick figure, wobbly boxes and marker lettering. The rest can be colourful.
+- Helpers are in `tools/doodle.js`: `MT`, `ln`, `box`, `circ`, `guy`. On dark backgrounds pass a light colour, e.g. `guy(x,y,s,q,sad,"#fff")`.
+
 ## Episode log
 | No. | Topic | Facts used |
 | --- | --- | --- |
