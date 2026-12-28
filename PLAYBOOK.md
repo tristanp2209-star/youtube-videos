@@ -7,14 +7,22 @@
 
 ## Every episode must have
 - A new topic (see the log below), with new visuals and a different structure from the last one.
-- 25 to 45 seconds; a hook scoring at least 70; the hook's question answered near the end; one question to viewers.
+- 25 to 45 seconds; a strong hook; the hook's question answered near the end; one question to viewers.
 - Every fact confirmed in at least two independent sources. Drop what cannot be confirmed.
 - Nothing unsuitable for a general audience, no claims about private people, no copied footage, music or art.
 
 ## Style (channel owner's request)
+- Every scene is notebook doodle style: `'paper'` backgrounds, marker lettering, wobbly outlines and colour washes. Use `episodes/001b-game-accidents-doodle/scene.js` as the model and copy its helpers (`wash`, `blk`, `burst`, `tag`, `fighter`, `dcar`). Shared helpers are in `tools/doodle.js`.
+- Draw new things each time. Do not reuse a whole scene from an earlier episode.
 - Keep topics varied: different games, eras and formats (myths, records, secrets, how things work, history).
-- Keep a little of the notebook doodle look in every episode: one or two `'paper'` scenes, usually the hook or the ending, or doodle accents such as the stick figure, wobbly boxes and marker lettering. The rest can be colourful.
-- Helpers are in `tools/doodle.js`: `MT`, `ln`, `box`, `circ`, `guy`. On dark backgrounds pass a light colour, e.g. `guy(x,y,s,q,sad,"#fff")`.
+
+## Making it grab people
+- List at least five topic ideas, checking what gaming viewers are talking about now. Pick the one with a famous game, a surprise in one sentence, and a picture that is funny as a doodle.
+- Motion and a readable claim in the first second. No greeting or introduction.
+- Open a question in the hook and hold the best answer for last. Something new on screen at least every three seconds.
+- Hook score 72 or more (STRONG) where possible, never below 70. Title under 40 characters with a number or a famous name, and true.
+- Never exaggerate a fact or mislead to get clicks. Do not promise the owner that a video will go viral.
+- From the second week, check the channel's Metricool analytics and lean towards what performed best.
 
 ## Voice (channel owner wants more emotion)
 - Set `"voice": "am_fenrir"` in `script.json`. It had a wider pitch range than the first voice (13.4 against 11.7 semitones).
