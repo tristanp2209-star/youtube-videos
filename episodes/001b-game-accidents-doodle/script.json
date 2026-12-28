@@ -1,0 +1,160 @@
+{
+ "voice": "am_fenrir",
+ "title": "4 mistakes that made gaming better",
+ "lines": [
+  {
+   "id": "hook",
+   "say": "You have run from this monster! But nobody told you what it was... before one mistake.",
+   "caption": "You have run from this monster! But nobody told you what it was... before 1 mistake.",
+   "speed": 1.08,
+   "pause": 0.3
+  },
+  {
+   "id": "four",
+   "say": "Four famous game features, that were total accidents!",
+   "speed": 1.14,
+   "pause": 0.3
+  },
+  {
+   "id": "si",
+   "say": "Space Invaders! The aliens were never programmed to speed up.",
+   "speed": 1.12,
+   "pause": 0.12
+  },
+  {
+   "id": "si",
+   "say": "The computer just ran faster, with fewer aliens to draw!",
+   "speed": 1.2,
+   "pause": 0.14
+  },
+  {
+   "id": "si",
+   "say": "That panic at the end? Total accident!",
+   "speed": 1.12,
+   "pause": 0.28
+  },
+  {
+   "id": "sf",
+   "say": "Street Fighter Two! A producer found a bug that let you sneak in extra hits.",
+   "caption": "Street Fighter 2! A producer found a bug that let you sneak in extra hits.",
+   "speed": 1.16,
+   "pause": 0.18
+  },
+  {
+   "id": "sf",
+   "say": "And they left it in! Now, we call them combos!",
+   "speed": 1.1,
+   "pause": 0.28
+  },
+  {
+   "id": "gta",
+   "say": "The first Grand Theft Auto? It was nearly cancelled.",
+   "speed": 1.02,
+   "pause": 0.25
+  },
+  {
+   "id": "gta",
+   "say": "Then a glitch made the police go psycho, and ram right into you!",
+   "speed": 1.22,
+   "pause": 0.14
+  },
+  {
+   "id": "gta",
+   "say": "The team loved it! So it stayed!",
+   "speed": 1.14,
+   "pause": 0.32
+  },
+  {
+   "id": "mc",
+   "say": "And that monster? It was supposed to be... a pig!",
+   "speed": 1.0,
+   "pause": 0.3
+  },
+  {
+   "id": "mc",
+   "say": "But its height and length got mixed up. So it stood up!",
+   "speed": 1.12,
+   "pause": 0.16
+  },
+  {
+   "id": "mc",
+   "say": "And the pig became, Minecraft's Creeper!",
+   "caption": "And the pig became Minecraft's Creeper!",
+   "speed": 1.05,
+   "pause": 0.3
+  },
+  {
+   "id": "cta",
+   "say": "So, which one surprised you most?",
+   "speed": 1.06,
+   "pause": 0.1
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "hit",
+   "line": 5,
+   "at": 1.32
+  },
+  {
+   "kind": "hit",
+   "line": 5,
+   "at": 1.6600000000000001
+  },
+  {
+   "kind": "hit",
+   "line": 5,
+   "at": 2.0
+  },
+  {
+   "kind": "hit",
+   "line": 5,
+   "at": 2.34
+  },
+  {
+   "kind": "hit",
+   "line": 5,
+   "at": 2.68
+  },
+  {
+   "kind": "hit",
+   "line": 5,
+   "at": 3.0200000000000005
+  },
+  {
+   "kind": "hit",
+   "line": 5,
+   "at": 3.3600000000000003
+  },
+  {
+   "kind": "hit",
+   "line": 5,
+   "at": 3.7
+  },
+  {
+   "kind": "hit",
+   "line": 5,
+   "at": 4.04
+  },
+  {
+   "kind": "hit",
+   "line": 5,
+   "at": 4.38
+  },
+  {
+   "kind": "hit",
+   "line": 5,
+   "at": 4.720000000000001
+  },
+  {
+   "kind": "hit",
+   "line": 5,
+   "at": 5.0600000000000005
+  },
+  {
+   "kind": "rise",
+   "line": 11,
+   "at": 1.1
+  }
+ ]
+}

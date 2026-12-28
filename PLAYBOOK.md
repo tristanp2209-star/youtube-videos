@@ -16,7 +16,13 @@
 - Keep a little of the notebook doodle look in every episode: one or two `'paper'` scenes, usually the hook or the ending, or doodle accents such as the stick figure, wobbly boxes and marker lettering. The rest can be colourful.
 - Helpers are in `tools/doodle.js`: `MT`, `ln`, `box`, `circ`, `guy`. On dark backgrounds pass a light colour, e.g. `guy(x,y,s,q,sad,"#fff")`.
 
+## Voice (channel owner wants more emotion)
+- Set `"voice": "am_fenrir"` in `script.json`. It had a wider pitch range than the first voice (13.4 against 11.7 semitones).
+- Write lines to be performed: short exclamations, questions, and a pause (`...`) before a reveal.
+- Vary the pace with per-line `speed` (about 1.0 for suspense, 1.2 for excitement) and `pause` in seconds.
+
 ## Episode log
 | No. | Topic | Facts used |
 | --- | --- | --- |
 | 001 | Game features that began as mistakes | Space Invaders speed-up, Street Fighter 2 combos, GTA police, Minecraft Creeper |
+| 001b | Doodle remake of 001 | Same as 001 |
