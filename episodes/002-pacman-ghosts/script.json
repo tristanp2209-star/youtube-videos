@@ -1,0 +1,12 @@
+{"voice":"am_fenrir","title":"1 Pac-Man ghost chickens out","lines":[
+{"id":"hook","say":"These four ghosts want you dead!","caption":"These 4 ghosts want you dead!","speed":1.14,"pause":0.15},
+{"id":"hook","say":"But one of them keeps quitting, before he gets you... Which one?","caption":"But 1 of them keeps quitting before he gets you. Which one?","speed":1.08,"pause":0.3},
+{"id":"red","say":"In the original Pac-Man, red is simple. He goes straight for you!","caption":"In the original Pac-Man, red is simple. He goes straight for you!","speed":1.16,"pause":0.28},
+{"id":"pink","say":"Pink is sneaky! Pink aims four spaces ahead of you... to cut you off!","caption":"Pink is sneaky! Pink aims 4 spaces ahead of you, to cut you off!","speed":1.12,"pause":0.28},
+{"id":"blue","say":"And blue? Blue uses red!","speed":1.08,"pause":0.14},
+{"id":"blue","say":"He checks where red is, then aims for the other side of you. It's a trap!","caption":"He checks where red is, then aims for the other side of you. It's a trap!","speed":1.16,"pause":0.3},
+{"id":"orange","say":"But orange... Orange charges right at you!","caption":"But orange charges right at you!","speed":1.04,"pause":0.16},
+{"id":"orange","say":"Then he gets within about eight spaces, and... nope! He runs back to his corner!","caption":"Then he gets within about 8 spaces, and nope! He runs back to his corner!","speed":1.12,"pause":0.3},
+{"id":"block","say":"Just don't stand in his way. He can still get you!","speed":1.14,"pause":0.3},
+{"id":"cta","say":"So, which ghost gets you every time?","speed":1.06,"pause":0.1}],
+"sfx":[{"kind":"rise","line":3,"at":2.6},{"kind":"rise","line":7,"at":2.2},{"kind":"hit","line":8,"at":1.5},{"kind":"hit","line":8,"at":1.6}]}
