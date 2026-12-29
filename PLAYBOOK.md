@@ -51,6 +51,9 @@ New episodes use this style. The two sections after it are earlier styles, kept 
 - From the second week, check the channel's Metricool analytics and lean towards what performed best.
 
 ## Voice (channel owner wants more emotion)
+- The owner called the first SCP narration "a little dry and bland" and the captions' grammar poor (29 Dec 2026). So: full, natural sentences, never clipped fragments; the worker reacts, jokes and worries; and each line is acted with `pitch`, `range`, `gain`, `speed` and `pause` (see the top of `tools/voice.py`). Lively lines go up and louder, scary lines slower, lower and quieter.
+- Voices: Kokoro names, or `st:5` to `st:9` for the male Supertonic voices. The owner is choosing from four samples; use the voice in `episodes/004-scp-087/script.json` for the worker.
+- Captions show whole phrases with correct grammar and punctuation. Read every phrase break; where one is awkward, set it yourself with `|` in `caption`.
 - Set `"voice": "am_fenrir"` in `script.json`. It had a wider pitch range than the first voice (13.4 against 11.7 semitones).
 - Write lines to be performed: short exclamations, questions, and a pause (`...`) before a reveal.
 - Vary the pace with per-line `speed` (about 1.0 for suspense, 1.2 for excitement) and `pause` in seconds.

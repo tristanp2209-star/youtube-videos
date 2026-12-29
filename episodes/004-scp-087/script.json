@@ -6,145 +6,210 @@
  "lines": [
   {
    "id": "a",
-   "say": "My job tonight? Guard one door.",
-   "speed": 1.1,
-   "pause": 0.15
+   "say": "Okay, I have one job tonight. Guard this door.",
+   "speed": 1.12,
+   "pause": 0.2,
+   "pitch": 0,
+   "range": 1.25,
+   "gain": 0
   },
   {
    "id": "a",
-   "say": "And never... ever... open it.",
-   "speed": 1.05,
-   "pause": 0.3,
-   "caption": "And never, ever open it."
+   "say": "And no matter what I hear... I can never, ever open it!",
+   "speed": 1.1,
+   "pause": 0.35,
+   "pitch": 1,
+   "range": 1.35,
+   "gain": 1,
+   "caption": "And no matter what I hear, I can never, ever open it!"
   },
   {
    "id": "v",
    "say": "I work for the S C P Foundation. We find things that should not exist, and we lock them away.",
-   "speed": 1.16,
+   "speed": 1.18,
    "pause": 0.25,
+   "pitch": 0,
+   "range": 1.2,
+   "gain": 0,
    "caption": "I work for the SCP Foundation. We find things that should not exist, and we lock them away."
   },
   {
    "id": "w",
-   "say": "Each one gets a number. This is S C P zero eight seven. The Stairwell.",
-   "speed": 1.12,
-   "pause": 0.22,
-   "caption": "Each one gets a number. This is SCP-087. The Stairwell."
+   "say": "Every one of them gets a number. This one is S C P zero eight seven, also known as The Stairwell.",
+   "speed": 1.16,
+   "pause": 0.25,
+   "pitch": 0,
+   "range": 1.2,
+   "gain": 0,
+   "caption": "Every one of them gets a number. This one is SCP-087, also known as The Stairwell."
   },
   {
    "id": "w",
-   "say": "Its class is Euclid. That means, we don't fully understand it, so we can't trust it.",
+   "say": "Its class is Euclid, which means we don't fully understand it. Yeah... that makes me feel so much better.",
+   "speed": 1.16,
+   "pause": 0.3,
+   "pitch": 0,
+   "range": 1.35,
+   "gain": 0,
+   "caption": "Its class is Euclid, | which means we don't | fully understand it. | Yeah, that makes me | feel so much better."
+  },
+  {
+   "id": "b",
+   "say": "From the outside, it looks like a normal janitor's closet.",
+   "speed": 1.16,
+   "pause": 0.15,
+   "pitch": 0,
+   "range": 1.2,
+   "gain": 0,
+   "caption": "From the outside, | it looks like a normal | janitor's closet."
+  },
+  {
+   "id": "b",
+   "say": "But inside, there's a staircase, in total darkness.",
+   "speed": 1.04,
+   "pause": 0.3,
+   "pitch": -1,
+   "range": 1.3,
+   "gain": -1,
+   "caption": "But inside, | there's a staircase | in total darkness."
+  },
+  {
+   "id": "c",
+   "say": "You go down thirteen steps, you reach a landing, and then there are thirteen more. Over, and over, and over!",
+   "speed": 1.2,
+   "pause": 0.2,
+   "pitch": 0,
+   "range": 1.3,
+   "gain": 0,
+   "caption": "You go down 13 steps, you reach a landing, and then there are 13 more. Over and over and over!"
+  },
+  {
+   "id": "c",
+   "say": "It goes far deeper than the building it's in, and nobody has ever found the bottom!",
    "speed": 1.14,
    "pause": 0.3,
-   "caption": "Its class is Euclid. That means we don't fully understand it, so we can't trust it."
-  },
-  {
-   "id": "b",
-   "say": "From outside, it looks like a janitor's closet.",
-   "speed": 1.16,
-   "pause": 0.12
-  },
-  {
-   "id": "b",
-   "say": "But inside, it's a staircase, in total darkness.",
-   "speed": 1.08,
-   "pause": 0.28,
-   "caption": "But inside, it's a staircase in total darkness."
-  },
-  {
-   "id": "c",
-   "say": "Thirteen steps. A landing. Thirteen more. Over and over.",
-   "speed": 1.14,
-   "pause": 0.15,
-   "caption": "13 steps. A landing. 13 more. Over and over."
-  },
-  {
-   "id": "c",
-   "say": "It goes far deeper than the building it's in. And nobody has ever found the bottom!",
-   "speed": 1.14,
-   "pause": 0.28
+   "pitch": 1,
+   "range": 1.35,
+   "gain": 1,
+   "caption": "It goes far deeper | than the building it's in, | and nobody has ever | found the bottom!"
   },
   {
    "id": "d",
-   "say": "A brighter flashlight won't help. The dark just... eats the light.",
+   "say": "And don't bother bringing a brighter flashlight. The dark just... eats the light.",
    "speed": 1.1,
-   "pause": 0.3,
-   "caption": "A brighter flashlight won't help. The dark just eats the light."
+   "pause": 0.35,
+   "pitch": 0,
+   "range": 1.3,
+   "gain": 0,
+   "caption": "And don't bother bringing a brighter flashlight. The dark just eats the light."
   },
   {
    "id": "e",
-   "say": "And from about two hundred meters down, you can hear a child, crying for help.",
-   "speed": 1.06,
-   "pause": 0.3,
-   "caption": "And from about 200 meters down, you can hear a child crying for help."
+   "say": "Then, there's the crying. About two hundred meters down, a child is begging for help.",
+   "speed": 1.02,
+   "pause": 0.35,
+   "pitch": -1,
+   "range": 1.3,
+   "gain": -2,
+   "caption": "Then there's the crying. About 200 meters down, a child is begging for help."
   },
   {
    "id": "f",
-   "say": "So we sent people in. Four trips, all on camera. But no matter how far they went, the crying never got closer.",
-   "speed": 1.17,
-   "pause": 0.35,
-   "caption": "So we sent people in. 4 trips, all on camera. But no matter how far they went, the crying never got closer."
+   "say": "So we sent people in. They made four trips, all on camera. But no matter how far they went, the crying never got any closer!",
+   "speed": 1.18,
+   "pause": 0.4,
+   "pitch": 0,
+   "range": 1.35,
+   "gain": 0,
+   "caption": "So we sent people in. | They made four trips, | all on camera. | But no matter how | far they went, | the crying never | got any closer!"
   },
   {
    "id": "g",
-   "say": "And every one of them, met this.",
-   "speed": 1.0,
-   "pause": 0.45,
-   "caption": "And every one of them met this."
+   "say": "And on every single trip... they met this.",
+   "speed": 0.98,
+   "pause": 0.5,
+   "pitch": -1,
+   "range": 1.3,
+   "gain": -2,
+   "caption": "And on every single trip, they met this."
   },
   {
    "id": "g",
-   "say": "A face. No pupils. No nose. No mouth.",
-   "speed": 1.0,
-   "pause": 0.35
-  },
-  {
-   "id": "g",
-   "say": "It's not the one crying. We don't know what it is. We only know, that people who see it, are terrified.",
-   "speed": 1.12,
-   "pause": 0.35,
-   "caption": "It's not the one crying. We don't know what it is. We only know that people who see it are terrified."
-  },
-  {
-   "id": "h",
-   "say": "After the fourth trip, we banned everyone from going in. Then, the knocking started. From the inside!",
-   "speed": 1.14,
-   "pause": 0.95,
-   "caption": "After the 4th trip, we banned everyone from going in. Then the knocking started. From the inside!"
-  },
-  {
-   "id": "h",
-   "say": "It went on for two weeks. So we covered the door in thick foam. And the knocking stopped!",
-   "speed": 1.16,
-   "pause": 0.12,
-   "caption": "It went on for 2 weeks. So we covered the door in thick foam. And the knocking stopped!"
-  },
-  {
-   "id": "h",
-   "say": "At least, that's what the report says.",
-   "speed": 1.08,
-   "pause": 0.35,
-   "caption": "At least that's what the report says."
-  },
-  {
-   "id": "i",
-   "say": "But I'm standing right here. And foam doesn't stop knocking.",
+   "say": "It's a face, with no pupils, no nose, and no mouth!",
    "speed": 1.04,
-   "pause": 0.35
+   "pause": 0.35,
+   "pitch": 1.5,
+   "range": 1.35,
+   "gain": 1,
+   "caption": "It's a face with no pupils, no nose, and no mouth!"
+  },
+  {
+   "id": "g",
+   "say": "It isn't the one crying, and we have no idea what it is. We just know that everyone who sees it is terrified. Me too, and I've only seen the photo!",
+   "speed": 1.18,
+   "pause": 0.35,
+   "pitch": 0,
+   "range": 1.4,
+   "gain": 0,
+   "caption": "It isn't the one crying, | and we have no idea what it is. | We just know that everyone | who sees it is terrified. | Me too, and I've only | seen the photo!"
+  },
+  {
+   "id": "h",
+   "say": "After the fourth trip, nobody was allowed in anymore. And then the knocking started... from the inside!",
+   "speed": 1.12,
+   "pause": 0.95,
+   "pitch": 0.5,
+   "range": 1.35,
+   "gain": 1,
+   "caption": "After the fourth trip, | nobody was allowed | in anymore. | And then the knocking started | from the inside!"
+  },
+  {
+   "id": "h",
+   "say": "It went on for two weeks! So we covered the door in thick foam, and the knocking stopped. Problem solved!",
+   "speed": 1.18,
+   "pause": 0.2,
+   "pitch": 1,
+   "range": 1.35,
+   "gain": 1
+  },
+  {
+   "id": "h",
+   "say": "Well... that's what the report says.",
+   "speed": 1.06,
+   "pause": 0.4,
+   "pitch": -1,
+   "range": 1.3,
+   "gain": -1,
+   "caption": "Well, that's what the report says."
   },
   {
    "id": "i",
-   "say": "It just stops you... hearing it.",
-   "speed": 0.94,
+   "say": "But I'm standing right here. And foam doesn't stop something from knocking.",
+   "speed": 1.04,
+   "pause": 0.4,
+   "pitch": -1,
+   "range": 1.3,
+   "gain": -2
+  },
+  {
+   "id": "i",
+   "say": "It just stops you... from hearing it.",
+   "speed": 0.92,
    "pause": 0.8,
-   "caption": "It just stops you hearing it."
+   "pitch": -2,
+   "range": 1.25,
+   "gain": -3,
+   "caption": "It just stops you | from hearing it."
   },
   {
    "id": "j",
    "say": "So... would you open the door?",
-   "speed": 1.02,
+   "speed": 1.0,
    "pause": 0.1,
-   "caption": "So, would YOU open the door?"
+   "pitch": 0,
+   "range": 1.3,
+   "gain": 0,
+   "caption": "So, would you open the door?"
   }
  ],
  "sfx": [
