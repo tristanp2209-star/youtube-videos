@@ -11,7 +11,17 @@
 - Every fact confirmed in at least two independent sources. Drop what cannot be confirmed.
 - Nothing unsuitable for a general audience, no claims about private people, no copied footage, music or art.
 
-## Style (channel owner's request)
+## Current style: "In this town" 3D stories (channel owner's request, 28 Dec 2026)
+New episodes use this style. The doodle section below is the earlier style, kept for reference.
+- Model: `episodes/003-town-levels/` (`script.json` with `"music": "town"`, and `scene.mjs`). Engine: `tools/town.mjs` (`person`, `put` poses, faces, `house`, `tree`, `mood` lights, `cam`). `tools/build.sh` works the same; the full build takes several minutes, so run it in the background.
+- Story: one impossible rule said as normal ("In this town, ..."), shown on a character at once. The hero is the exception. Show the rule in daily life, one person who benefits, a discovery, then an ending that flips the start. Plant the ending early. Finish with a question that fits the rule. 40 to 70 seconds.
+- Write an original rule and story every time. Check with WebSearch that it is not a copy of a known video. The trend is flooded, so the story matters most. These are made-up stories, so the two-sources rule applies only to real facts.
+- Recurring hero: messy brown hair, green hoodie with a yellow lightning bolt, orange headphones. Rex (purple jacket, gold crown) can return as the rival. Give new side characters their own look. Never copy another creator's or a game's characters, logos or sounds, or use "Roblox" to suggest an official video.
+- Three or four places, revisited. A new shot about every two seconds, camera always moving slowly, clear face in the first second. Keep faces above the captions and signs inside the frame, and do not show the twist early.
+- The hook scorer is built for how-to videos and marks this trend's opening low. For these stories, judge the hook by the rule being clear in one sentence and visible with the sound off.
+- Nothing cruel, gory or frightening, since younger viewers will see it. Do not target it at children: general audience.
+
+## Earlier style: notebook doodle
 - Every scene is notebook doodle style: `'paper'` backgrounds, marker lettering, wobbly outlines and colour washes. Use `episodes/001b-game-accidents-doodle/scene.js` as the model and copy its helpers (`wash`, `blk`, `burst`, `tag`, `fighter`, `dcar`). Shared helpers are in `tools/doodle.js`.
 - Draw new things each time. Do not reuse a whole scene from an earlier episode.
 - Keep topics varied: different games, eras and formats (myths, records, secrets, how things work, history).
@@ -35,6 +45,7 @@
 | 001 | Game features that began as mistakes | Space Invaders speed-up, Street Fighter 2 combos, GTA police, Minecraft Creeper |
 | 001b | Doodle remake of 001 | Same as 001 |
 | 002 | How Pac-Man's four ghosts hunt | Red targets you, pink aims 4 tiles ahead, blue uses red's position, orange retreats to his corner within about 8 tiles |
+| 003 | In this town, everyone has a level (3D story) | Fiction: the number counts lies told |
 
 ## Editing the owner's own clips
 - `tools/setup-listen.sh` once, then `.cache/venv/bin/python tools/listen.py <clip> <output folder>` writes `words.json` (each word with start and end), `transcript.txt` and `captions.srt`. English only, runs on this machine, sends the audio nowhere.
