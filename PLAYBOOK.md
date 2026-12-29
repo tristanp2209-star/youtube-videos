@@ -50,6 +50,9 @@ New episodes use this style. The two sections after it are earlier styles, kept 
 - Never exaggerate a fact or mislead to get clicks. Do not promise the owner that a video will go viral.
 - From the second week, check the channel's Metricool analytics and lean towards what performed best.
 
+## Posting time
+- 9:30 AM America/Chicago every day, YouTube and Instagram (owner's request, 28 Dec 2026).
+
 ## Voice (channel owner wants more emotion)
 - The owner called the first SCP narration "a little dry and bland" and the captions' grammar poor (29 Dec 2026). So: full, natural sentences, never clipped fragments; the worker reacts, jokes and worries; and each line is acted with `pitch`, `range`, `gain`, `speed` and `pause` (see the top of `tools/voice.py`). Lively lines go up and louder, scary lines slower, lower and quieter.
 - Voices: Kokoro names, or `st:5` to `st:9` for the male Supertonic voices. The owner chose `"voice": "st:5"` for the worker (29 Dec 2026): always use it for him, with `pitch` 0 and `range` 1.
@@ -65,7 +68,7 @@ New episodes use this style. The two sections after it are earlier styles, kept 
 | 001b | Doodle remake of 001 | Same as 001 |
 | 002 | How Pac-Man's four ghosts hunt | Red targets you, pink aims 4 tiles ahead, blue uses red's position, orange retreats to his corner within about 8 tiles |
 | 003 | In this town, everyone has a level (3D story) | Fiction: the number counts lies told. Unfinished: final render stopped by the owner, never posted |
-| 004 | SCP-087 The Stairwell (first SCP story, model for the rest) | Article by Zaeyde: 13 steps then a landing, light above 75 watts does not help, child's cries about 200 m down never get closer, face with no pupils, nostrils or mouth, four explorations, two weeks of knocking, door padded. The guard and the ending are ours |
+| 004 | SCP-087 The Stairwell (first SCP story, model for the rest) | Article by Zaeyde: 13 steps then a landing, light above 75 watts does not help, child's cries about 200 m down never get closer, face with no pupils, nostrils or mouth, four explorations, two weeks of knocking, door padded. The guard and the ending are ours. Approved by the owner; scheduled for 30 Dec 2026, 9:30 AM Central, on both networks |
 
 ## Editing the owner's own clips
 - `tools/setup-listen.sh` once, then `.cache/venv/bin/python tools/listen.py <clip> <output folder>` writes `words.json` (each word with start and end), `transcript.txt` and `captions.srt`. English only, runs on this machine, sends the audio nowhere.
