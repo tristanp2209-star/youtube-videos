@@ -33,7 +33,7 @@ const scr=i=>(c,w,h)=>{c.fillStyle=i?'#3a0808':'#06231a';c.fillRect(0,0,w,h);c.s
 function plan(){const A=shot;
 // 0 it starts to turn round
 A(0,Q('cell',DIM,[2.4,5.4,9],[1,5.8,5.4],[0,4.6,-3],[0,5.6,-3],56,(u,t)=>{const k=ease((u-.9)/.95);sh(0,-3.4,Math.PI-.15+k*2.6,'stand',t,{c:u>1.35})},{on:u=>label(u,1.65,"DON'T LOOK!",330,170,RED)}));
-A(at(1),Q('office',DIM,[-1.2,5.6,8.4],[-1.8,5.8,6.8],[-1.7,5.2,-3],[-2.1,5.4,-4],58,(u,t)=>P(me,.1,-3,-.1,'talk','sweat',t)));
+A(at(1),Q('office',DIM,[-1.2,5.6,8.4],[-2.2,5.8,8.4],[-2.2,5.2,-3],[-2.7,5.4,-4],58,(u,t)=>P(me,.1,-3,-.1,'talk','sweat',t)));
 A(at(2),Q('vault',DIM,[0,6.5,14],[0,6,9],[0,6.2,-10],[0,6,-10],62,(u,t,k,q,o)=>{P(me,o-1.4,-6+u*2.4,.1,'walk','happy',t);P(co,o+2,-14+u*2,0,'walk','bored',t)}));
 A(at(2,1.85),Q('vault',DIM,[1.5,4.8,6],[-1.2,5.2,4.6],[-2,5,-7],[-5.6,5.2,-7],60,(u,t,k,q,o)=>P(me,o-1.8,-4.4,-1,u>1?'shock':'idle',u>1?'shock':'talk',t)));
 A(at(2,3.55),Q('vault',DIM,[0,4.8,3.4],[0,5.1,5.4],[0,4.9,-3],[0,5,-3],58,(u,t,k,q,o)=>P(me,o,-2.6,0,'cross','smug',t)));
@@ -54,7 +54,7 @@ A(at(14),Q('office',DIM,[.3,5.4,4.8],[0,5.4,4],[0,3.5,-2],[0,3.6,-2],58,(u,t)=>{
 A(at(15),Q('office',DIM,[0,5,1.4],[0,5,1],[0,4.95,-3],[0,4.95,-3],50,(u,t)=>P(me,0,-2.6,0,'idle','sweat',t)));
 A(at(16),Q('office',{...DIM,hemi:[1.3,0xc8d4ee]},[1.4,8.6,7],[.4,7,4.6],[0,3.4,.6],[0,3,1.6],54,(u,t)=>{env.visible=true;P(me,0,-2.4,0,'idle','talk',t,{nod:.3})}));
 A(at(17),Q('office',{...DIM,hemi:[1.3,0xc8d4ee]},[.6,5.4,5],[.2,5.4,3.8],[0,3.5,-2],[0,3.6,-2],56,(u,t)=>{const s=u>1.55;P(me,0,-2.4,0,'reach',s?'shock':'happy',t);me.LA.rotation.set(-1.05,0,.4);me.RA.rotation.set(-1.05,0,-.4);if(s)me.B.position.x=.04*Math.sin(t*40);photo.visible=true;photo.scale.setScalar(.85);photo.position.set(0,3.35,-.6);photo.rotation.set(-.12,0,s?.04*Math.sin(t*38):0)},{}));
-A(at(18),Q('office',ALARM,[3.4,6.8,2.6],[4.6,7.3,.2],[4.8,7.3,-6],[5,7.5,-6],54,(u,t)=>{mon[1].visible=true;mon[0].visible=false;mon[1].material.emissiveIntensity=Math.floor(t*4)%2?.35:1.1},{sh:.012}));
+A(at(18),Q('office',ALARM,[4,6.4,6.4],[4.8,6.9,3.6],[4.9,6.7,-6],[5,6.9,-6],54,(u,t)=>{mon[1].visible=true;mon[0].visible=false;mon[1].material.emissiveIntensity=Math.floor(t*4)%2?.35:1.1},{sh:.012}));
 A(at(19,-.12),Q('vault',ALARM,[0,4.6,8.4],[0,4.4,9.6],[0,4.8,-6],[0,4.8,-6],62,(u,t,k,q,o)=>{P(me,-1.5,-1+u*1.1,.12,'run','shock',t);sh(1.9,lerp(-40,-5,cl01(u/q.d)),0,'run',t,{c:1})},{sh:.03,on:u=>label(u,.95,'RUN OR HIDE?',215,150,RED)}));
 }
 story({build,plan,people:()=>{me=worker();co=coworker();sq=[0,1,2].map(i=>person({skin:['#e3b58c','#8d5a3b','#f0c8a0'][i],shirt:'#3d4a3d',pants:'#2f382f',shoes:'#1a1d1a',cap:'#2c352c',seed:i*1.3}));return[me,co,...sq]},reset(){shy.G.visible=env.visible=photo.visible=kid.visible=mon[1].visible=bagHand.visible=false;mon[0].visible=true;flash.forEach(f=>f.visible=false)}});
