@@ -1,0 +1,312 @@
+{
+ "voice": "st:5",
+ "title": "SCP-096: do NOT look at its face",
+ "music": "dark",
+ "credit": "Based on \"SCP-096\" by Dr Dan, from the SCP Wiki: https://scpwiki.com/scp-096 (CC BY-SA 3.0). Content relating to the SCP Foundation is licensed under Creative Commons Sharealike 3.0 and all concepts originate from https://scpwiki.com and its authors. This video, being derived from this content, is hereby also released under Creative Commons Sharealike 3.0.",
+ "lines": [
+  {
+   "id": "a",
+   "say": "Whatever you do tonight, do not look at its face!",
+   "speed": 1.16,
+   "pause": 0.2,
+   "gain": 1,
+   "caption": "Whatever you do tonight, | do not look at its face!"
+  },
+  {
+   "id": "a",
+   "say": "Not in person, not on video, not even in a photo.",
+   "speed": 1.2,
+   "pause": 0.35,
+   "gain": 0
+  },
+  {
+   "id": "b",
+   "say": "I work for the S C P Foundation. We find things that should not exist, and we lock them away.",
+   "speed": 1.25,
+   "pause": 0.2,
+   "gain": 0,
+   "caption": "I work for the SCP Foundation. | We find things | that should not exist, | and we lock them away."
+  },
+  {
+   "id": "b",
+   "say": "This one is S C P zero nine six. Most people call it the Shy Guy.",
+   "speed": 1.2,
+   "pause": 0.3,
+   "gain": 0,
+   "caption": "This one is SCP-096. | Most people call it | the Shy Guy."
+  },
+  {
+   "id": "b",
+   "say": "Its class is Euclid. That means we don't fully understand it, so nobody here gets to relax.",
+   "caption": "Its class is Euclid. | That means we don't | fully understand it, | so nobody here gets to relax.",
+   "speed": 1.22,
+   "pause": 0.3,
+   "gain": 0
+  },
+  {
+   "id": "c",
+   "say": "It's almost eight feet tall, it's pale all over, and its arms are way too long.",
+   "speed": 1.2,
+   "pause": 0.25,
+   "gain": 0,
+   "caption": "It's almost eight feet tall, | it's pale all over, | and its arms are | way too long."
+  },
+  {
+   "id": "c",
+   "say": "Most of the day, it's calm. It just paces back and forth along one wall.",
+   "speed": 1.18,
+   "pause": 0.35,
+   "gain": 0,
+   "caption": "Most of the day, it's calm. | It just paces back and forth | along one wall."
+  },
+  {
+   "id": "d",
+   "say": "But if anyone sees its face, everything changes.",
+   "speed": 1.08,
+   "pause": 0.3,
+   "gain": -1,
+   "caption": "But if anyone sees its face, | everything changes."
+  },
+  {
+   "id": "d",
+   "say": "It covers its face with its hands. It screams, and it cries.",
+   "speed": 1.1,
+   "pause": 0.3,
+   "gain": 0,
+   "caption": "It covers its face | with its hands. | It screams, and it cries."
+  },
+  {
+   "id": "e",
+   "say": "Then, a minute or two later, it starts running. Straight at whoever looked.",
+   "speed": 1.16,
+   "pause": 0.3,
+   "gain": 1,
+   "caption": "Then, a minute or two later, | it starts running. | Straight at whoever looked."
+  },
+  {
+   "id": "e",
+   "say": "You can hide anywhere you like. It always knows where you are.",
+   "speed": 1.12,
+   "pause": 0.35,
+   "gain": -1,
+   "caption": "You can hide anywhere you like. | It always knows where you are."
+  },
+  {
+   "id": "f",
+   "say": "And nothing stops it! The team that caught it fired about a thousand rounds, and it didn't even flinch.",
+   "speed": 1.24,
+   "pause": 0.25,
+   "gain": 1,
+   "caption": "And nothing stops it! | The team that caught it | fired about a thousand rounds, | and it didn't even flinch."
+  },
+  {
+   "id": "f",
+   "say": "Do you know what finally worked? A bag. They put a bag over its head!",
+   "speed": 1.18,
+   "pause": 0.35,
+   "gain": 1,
+   "caption": "Do you know | what finally worked? | A bag. | They put a bag over its head!"
+  },
+  {
+   "id": "g",
+   "say": "So now it lives in a steel cube, with no windows and no cameras. We only have sensors to tell us it's still inside.",
+   "speed": 1.22,
+   "pause": 0.3,
+   "gain": 0,
+   "caption": "So now it lives in a steel cube | with no windows | and no cameras. | We only have sensors | to tell us it's still inside."
+  },
+  {
+   "id": "g",
+   "say": "Drawings of it are safe, by the way. So you're fine.",
+   "speed": 1.18,
+   "pause": 0.2,
+   "gain": 0,
+   "caption": "Drawings of it are safe, | by the way. | So you're fine."
+  },
+  {
+   "id": "g",
+   "say": "Probably.",
+   "speed": 1.0,
+   "pause": 0.45,
+   "gain": -1
+  },
+  {
+   "id": "h",
+   "say": "But tonight, somebody left an envelope on my desk.",
+   "speed": 1.12,
+   "pause": 0.25,
+   "gain": 0,
+   "caption": "But tonight, somebody left | an envelope on my desk."
+  },
+  {
+   "id": "h",
+   "say": "I thought it was a birthday card. It was not a birthday card.",
+   "speed": 1.14,
+   "pause": 0.4,
+   "gain": 0,
+   "caption": "I thought it was | a birthday card. | It was not a birthday card."
+  },
+  {
+   "id": "i",
+   "say": "That was about one minute ago.",
+   "speed": 1.0,
+   "pause": 0.9,
+   "gain": -2
+  },
+  {
+   "id": "j",
+   "say": "So... would you run, or would you hide?",
+   "speed": 1.05,
+   "pause": 0.1,
+   "gain": 0,
+   "caption": "So, would you run, | or would you hide?"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "sting",
+   "line": 0,
+   "at": 1.65
+  },
+  {
+   "kind": "hit",
+   "line": 4,
+   "at": 0.6
+  },
+  {
+   "kind": "hit",
+   "line": 5,
+   "at": 0.9
+  },
+  {
+   "kind": "hit",
+   "line": 5,
+   "at": 2.9
+  },
+  {
+   "kind": "sting",
+   "line": 8,
+   "at": 1.9
+  },
+  {
+   "kind": "hit",
+   "line": 9,
+   "at": 1.6
+  },
+  {
+   "kind": "hit",
+   "line": 9,
+   "at": 1.9200000000000002
+  },
+  {
+   "kind": "hit",
+   "line": 9,
+   "at": 2.24
+  },
+  {
+   "kind": "hit",
+   "line": 9,
+   "at": 2.56
+  },
+  {
+   "kind": "hit",
+   "line": 9,
+   "at": 2.88
+  },
+  {
+   "kind": "hit",
+   "line": 9,
+   "at": 3.2
+  },
+  {
+   "kind": "hit",
+   "line": 9,
+   "at": 3.52
+  },
+  {
+   "kind": "hit",
+   "line": 11,
+   "at": 2.4
+  },
+  {
+   "kind": "hit",
+   "line": 11,
+   "at": 2.57
+  },
+  {
+   "kind": "hit",
+   "line": 11,
+   "at": 2.7399999999999998
+  },
+  {
+   "kind": "hit",
+   "line": 11,
+   "at": 2.91
+  },
+  {
+   "kind": "hit",
+   "line": 11,
+   "at": 3.08
+  },
+  {
+   "kind": "hit",
+   "line": 11,
+   "at": 3.25
+  },
+  {
+   "kind": "hit",
+   "line": 11,
+   "at": 3.42
+  },
+  {
+   "kind": "hit",
+   "line": 11,
+   "at": 3.59
+  },
+  {
+   "kind": "hit",
+   "line": 11,
+   "at": 3.76
+  },
+  {
+   "kind": "hit",
+   "line": 12,
+   "at": 1.55
+  },
+  {
+   "kind": "rise",
+   "line": 12,
+   "at": 2.2
+  },
+  {
+   "kind": "hit",
+   "line": 17,
+   "at": 1.6
+  },
+  {
+   "kind": "sting",
+   "line": 17,
+   "at": 1.9
+  },
+  {
+   "kind": "knock",
+   "line": 18,
+   "at": 1.35
+  },
+  {
+   "kind": "knock",
+   "line": 18,
+   "at": 1.65
+  },
+  {
+   "kind": "knock",
+   "line": 18,
+   "at": 1.9
+  },
+  {
+   "kind": "knock",
+   "line": 18,
+   "at": 2.08
+  }
+ ]
+}
