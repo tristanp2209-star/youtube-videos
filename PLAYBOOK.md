@@ -20,7 +20,8 @@ New episodes use this style. The two sections after it are earlier styles, kept 
 - Suspense, not gore. No suicide, self-harm, abuse, torture or sexual themes; skip articles built on them. General audience, never aimed at children.
 
 ### Licence (must be followed in every SCP episode)
-- SCP Wiki text is CC BY-SA 3.0. Credit it in the YouTube description AND the Instagram caption: `Based on "SCP-NNN" by AUTHOR, from the SCP Wiki: LINK. CC BY-SA 3.0. This video is also released under CC BY-SA 3.0: creativecommons.org/licenses/by-sa/3.0`. Find the real author; if the author cannot be confirmed, choose another SCP.
+- SCP Wiki text is CC BY-SA 3.0. Credit it in the YouTube description AND the Instagram caption: `Based on "SCP-NNN" by AUTHOR, from the SCP Wiki: https://scpwiki.com/scp-nnn (CC BY-SA 3.0). Content relating to the SCP Foundation is licensed under Creative Commons Sharealike 3.0 and all concepts originate from https://scpwiki.com and its authors. This video, being derived from this content, is hereby also released under Creative Commons Sharealike 3.0.` The article and its author are readable at https://scp-wiki.wikidot.com/scp-nnn (see "Licensing / Citation" at the foot). If the author cannot be confirmed, choose another SCP.
+- The wiki's licensing guide allows monetised videos on these terms (read 28 Dec 2026).
 - Because of ShareAlike, the finished video and its script are CC BY-SA 3.0 too, so others may reuse them. Put the same credit in `script.json` as `"credit"`.
 - Draw every anomaly from its description. Do not copy photos, fan art, music or other channels' designs. Do not use the original SCP-173 statue design: it has separate restrictions.
 - "SCP Explained" is an existing large channel. Do not use its name, logo, characters or thumbnail style, and do not claim to be official.
