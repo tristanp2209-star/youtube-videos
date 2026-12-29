@@ -11,8 +11,21 @@
 - Every fact confirmed in at least two independent sources. Drop what cannot be confirmed.
 - Nothing unsuitable for a general audience, no claims about private people, no copied footage, music or art.
 
-## Current style: "In this town" 3D stories (channel owner's request, 28 Dec 2026)
-New episodes use this style. The doodle section below is the earlier style, kept for reference.
+## Current style: SCP stories told by a Foundation worker (channel owner's request, 28 Dec 2026)
+New episodes use this style. The two sections after it are earlier styles, kept for reference.
+- Each episode explains one SCP anomaly through one recurring worker, who narrates in the first person ("My job tonight: guard this door"). Mix shots through his eyes (hands, flashlight, clipboard) with shots of him reacting. He is a nervous, dry-humoured night-shift containment worker: grey uniform, orange safety vest, cap, ID badge. Same look and voice every time.
+- Use the 3D block engine (`tools/town.mjs`, model `episodes/003-town-levels/scene.mjs`) with darker sets: concrete corridors, containment doors, warning signs, flashlight. Keep pictures readable on a phone.
+- Shape: his task and one strange rule in the first three seconds; what the anomaly does; the moment something goes wrong; an ending that lands. Finish with one question. 40 to 70 seconds.
+- Stay true to the article: number, name, abilities and rules must match it. Confirm them in the article itself where reachable, otherwise in two independent sources. The worker and his shift are our own fiction; do not present them as part of the article.
+- Suspense, not gore. No suicide, self-harm, abuse, torture or sexual themes; skip articles built on them. General audience, never aimed at children.
+
+### Licence (must be followed in every SCP episode)
+- SCP Wiki text is CC BY-SA 3.0. Credit it in the YouTube description AND the Instagram caption: `Based on "SCP-NNN" by AUTHOR, from the SCP Wiki: LINK. CC BY-SA 3.0. This video is also released under CC BY-SA 3.0: creativecommons.org/licenses/by-sa/3.0`. Find the real author; if the author cannot be confirmed, choose another SCP.
+- Because of ShareAlike, the finished video and its script are CC BY-SA 3.0 too, so others may reuse them. Put the same credit in `script.json` as `"credit"`.
+- Draw every anomaly from its description. Do not copy photos, fan art, music or other channels' designs. Do not use the original SCP-173 statue design: it has separate restrictions.
+- "SCP Explained" is an existing large channel. Do not use its name, logo, characters or thumbnail style, and do not claim to be official.
+
+## Earlier style: "In this town" 3D stories
 - Model: `episodes/003-town-levels/` (`script.json` with `"music": "town"`, and `scene.mjs`). Engine: `tools/town.mjs` (`person`, `put` poses, faces, `house`, `tree`, `mood` lights, `cam`). `tools/build.sh` works the same; the full build takes several minutes, so run it in the background.
 - Story: one impossible rule said as normal ("In this town, ..."), shown on a character at once. The hero is the exception. Show the rule in daily life, one person who benefits, a discovery, then an ending that flips the start. Plant the ending early. Finish with a question that fits the rule. 40 to 70 seconds.
 - Write an original rule and story every time. Check with WebSearch that it is not a copy of a known video. The trend is flooded, so the story matters most. These are made-up stories, so the two-sources rule applies only to real facts.
@@ -45,7 +58,7 @@ New episodes use this style. The doodle section below is the earlier style, kept
 | 001 | Game features that began as mistakes | Space Invaders speed-up, Street Fighter 2 combos, GTA police, Minecraft Creeper |
 | 001b | Doodle remake of 001 | Same as 001 |
 | 002 | How Pac-Man's four ghosts hunt | Red targets you, pink aims 4 tiles ahead, blue uses red's position, orange retreats to his corner within about 8 tiles |
-| 003 | In this town, everyone has a level (3D story) | Fiction: the number counts lies told |
+| 003 | In this town, everyone has a level (3D story) | Fiction: the number counts lies told. Unfinished: final render stopped by the owner, never posted |
 
 ## Editing the owner's own clips
 - `tools/setup-listen.sh` once, then `.cache/venv/bin/python tools/listen.py <clip> <output folder>` writes `words.json` (each word with start and end), `transcript.txt` and `captions.srt`. English only, runs on this machine, sends the audio nowhere.
