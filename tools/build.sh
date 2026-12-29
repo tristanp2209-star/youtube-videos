@@ -8,6 +8,6 @@ if [ -f $E/scene.mjs ]; then NODE_PATH=$R/.cache/three/node_modules $R/.cache/th
 $P tools/voice.py .cache $W
 if [ "${2:-}" = preview ]; then rm -f $W/s*.jpg; node tools/render.js $W $(python3 -c "import json;print(','.join(['0.03']+[str(l['end']-.1) for l in json.load(open('$W/tl.json'))['lines']]))"); ffmpeg -y -loglevel error -i $W/s%02d.jpg -vf scale=320:-1,tile=8x3 -frames:v 1 $W/sheet.jpg; echo $W/sheet.jpg; exit; fi
 $P tools/music.py $W; node tools/render.js $W
-(cd $W; printf 'file p%s.mp4\n' 0 1 2 3 > l.txt; ffmpeg -y -loglevel error -f concat -i l.txt -i mix.wav -c:v copy -af loudnorm=I=-14:TP=-1.5 -ar 48000 -c:a aac -b:a 192k -shortest -movflags +faststart out.mp4; ffmpeg -y -loglevel error -i out.mp4 -vf "fps=1/2.35,scale=320:-1,tile=8x3" -frames:v 1 sheet.jpg)
+(cd $W; printf 'file p%s.mp4\n' 0 1 2 3 > l.txt; ffmpeg -y -loglevel error -f concat -i l.txt -i mix.wav -c:v copy -af loudnorm=I=-14:TP=-1.5 -ar 48000 -c:a aac -b:a 192k -shortest -movflags +faststart out.mp4; ffmpeg -y -loglevel error -i out.mp4 -vf "fps=1/2.5,scale=230:-1,tile=10x4" -frames:v 1 sheet.jpg)
 mkdir -p videos; cp $W/out.mp4 videos/$1.mp4
 ffprobe -v error -show_entries stream=codec_name,width,height,duration -of csv videos/$1.mp4; ffmpeg -i videos/$1.mp4 -af volumedetect -vn -f null - 2>&1 | grep -E 'mean_vol|max_vol'; echo $W/sheet.jpg
