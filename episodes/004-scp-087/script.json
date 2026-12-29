@@ -1,0 +1,232 @@
+{
+ "voice": "am_fenrir",
+ "title": "SCP-087: never open this door",
+ "music": "dark",
+ "credit": "Based on \"SCP-087\" by Zaeyde, from the SCP Wiki: https://scpwiki.com/scp-087 (CC BY-SA 3.0). Content relating to the SCP Foundation is licensed under Creative Commons Sharealike 3.0 and all concepts originate from https://scpwiki.com and its authors. This video, being derived from this content, is hereby also released under Creative Commons Sharealike 3.0.",
+ "lines": [
+  {
+   "id": "a",
+   "say": "My job tonight? Guard one door.",
+   "speed": 1.1,
+   "pause": 0.15
+  },
+  {
+   "id": "a",
+   "say": "And never... ever... open it.",
+   "speed": 1.05,
+   "pause": 0.3,
+   "caption": "And never, ever open it."
+  },
+  {
+   "id": "v",
+   "say": "I work for the S C P Foundation. We find things that should not exist, and we lock them away.",
+   "speed": 1.16,
+   "pause": 0.25,
+   "caption": "I work for the SCP Foundation. We find things that should not exist, and we lock them away."
+  },
+  {
+   "id": "w",
+   "say": "Each one gets a number. This is S C P zero eight seven. The Stairwell.",
+   "speed": 1.12,
+   "pause": 0.22,
+   "caption": "Each one gets a number. This is SCP-087. The Stairwell."
+  },
+  {
+   "id": "w",
+   "say": "Its class is Euclid. That means, we don't fully understand it, so we can't trust it.",
+   "speed": 1.14,
+   "pause": 0.3,
+   "caption": "Its class is Euclid. That means we don't fully understand it, so we can't trust it."
+  },
+  {
+   "id": "b",
+   "say": "From outside, it looks like a janitor's closet.",
+   "speed": 1.16,
+   "pause": 0.12
+  },
+  {
+   "id": "b",
+   "say": "But inside, it's a staircase, in total darkness.",
+   "speed": 1.08,
+   "pause": 0.28,
+   "caption": "But inside, it's a staircase in total darkness."
+  },
+  {
+   "id": "c",
+   "say": "Thirteen steps. A landing. Thirteen more. Over and over.",
+   "speed": 1.14,
+   "pause": 0.15,
+   "caption": "13 steps. A landing. 13 more. Over and over."
+  },
+  {
+   "id": "c",
+   "say": "It goes far deeper than the building it's in. And nobody has ever found the bottom!",
+   "speed": 1.14,
+   "pause": 0.28
+  },
+  {
+   "id": "d",
+   "say": "A brighter flashlight won't help. The dark just... eats the light.",
+   "speed": 1.1,
+   "pause": 0.3,
+   "caption": "A brighter flashlight won't help. The dark just eats the light."
+  },
+  {
+   "id": "e",
+   "say": "And from about two hundred meters down, you can hear a child, crying for help.",
+   "speed": 1.06,
+   "pause": 0.3,
+   "caption": "And from about 200 meters down, you can hear a child crying for help."
+  },
+  {
+   "id": "f",
+   "say": "So we sent people in. Four trips, all on camera. But no matter how far they went, the crying never got closer.",
+   "speed": 1.17,
+   "pause": 0.35,
+   "caption": "So we sent people in. 4 trips, all on camera. But no matter how far they went, the crying never got closer."
+  },
+  {
+   "id": "g",
+   "say": "And every one of them, met this.",
+   "speed": 1.0,
+   "pause": 0.45,
+   "caption": "And every one of them met this."
+  },
+  {
+   "id": "g",
+   "say": "A face. No pupils. No nose. No mouth.",
+   "speed": 1.0,
+   "pause": 0.35
+  },
+  {
+   "id": "g",
+   "say": "It's not the one crying. We don't know what it is. We only know, that people who see it, are terrified.",
+   "speed": 1.12,
+   "pause": 0.35,
+   "caption": "It's not the one crying. We don't know what it is. We only know that people who see it are terrified."
+  },
+  {
+   "id": "h",
+   "say": "After the fourth trip, we banned everyone from going in. Then, the knocking started. From the inside!",
+   "speed": 1.14,
+   "pause": 0.95,
+   "caption": "After the 4th trip, we banned everyone from going in. Then the knocking started. From the inside!"
+  },
+  {
+   "id": "h",
+   "say": "It went on for two weeks. So we covered the door in thick foam. And the knocking stopped!",
+   "speed": 1.16,
+   "pause": 0.12,
+   "caption": "It went on for 2 weeks. So we covered the door in thick foam. And the knocking stopped!"
+  },
+  {
+   "id": "h",
+   "say": "At least, that's what the report says.",
+   "speed": 1.08,
+   "pause": 0.35,
+   "caption": "At least that's what the report says."
+  },
+  {
+   "id": "i",
+   "say": "But I'm standing right here. And foam doesn't stop knocking.",
+   "speed": 1.04,
+   "pause": 0.35
+  },
+  {
+   "id": "i",
+   "say": "It just stops you... hearing it.",
+   "speed": 0.94,
+   "pause": 0.8,
+   "caption": "It just stops you hearing it."
+  },
+  {
+   "id": "j",
+   "say": "So... would you open the door?",
+   "speed": 1.02,
+   "pause": 0.1,
+   "caption": "So, would YOU open the door?"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "hit",
+   "line": 2,
+   "at": 3.0
+  },
+  {
+   "kind": "hit",
+   "line": 4,
+   "at": 0.3
+  },
+  {
+   "kind": "sting",
+   "line": 12,
+   "at": 1.0
+  },
+  {
+   "kind": "hit",
+   "line": 13,
+   "at": 0
+  },
+  {
+   "kind": "hit",
+   "line": 13,
+   "at": 0.55
+  },
+  {
+   "kind": "hit",
+   "line": 13,
+   "at": 1.15
+  },
+  {
+   "kind": "hit",
+   "line": 13,
+   "at": 1.75
+  },
+  {
+   "kind": "knock",
+   "line": 15,
+   "at": 3.35
+  },
+  {
+   "kind": "knock",
+   "line": 15,
+   "at": 4.3
+  },
+  {
+   "kind": "knock",
+   "line": 15,
+   "at": 5.15
+  },
+  {
+   "kind": "knock",
+   "line": 15,
+   "at": 5.6
+  },
+  {
+   "kind": "hit",
+   "line": 16,
+   "at": 1.75
+  },
+  {
+   "kind": "hit",
+   "line": 16,
+   "at": 2.05
+  },
+  {
+   "kind": "hit",
+   "line": 16,
+   "at": 2.35
+  },
+  {
+   "kind": "hit",
+   "line": 16,
+   "at": 2.65
+  },
+  {
+   "kind": "sting",
+   "line": 19,
+   "at": 0.75
+  }
+ ]
+}

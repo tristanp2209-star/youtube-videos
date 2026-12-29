@@ -7,7 +7,15 @@ def sq(f,d,dec):t=np.arange(int(d*sr))/sr;return sum(np.sin(2*np.pi*f*k*t)/k for
 TOWN=json.load(open(D+'/script.json')).get('music')=='town'
 b=60/140;C=[(110,[220,261.6,329.6,440]),(87.3,[174.6,220,261.6,349.2]),(130.8,[261.6,329.6,392,523.3]),(98,[196,246.9,293.7,392])]
 def pl(f,d,dec):t=np.arange(int(d*sr))/sr;return(np.sin(2*np.pi*f*t)+.35*np.sin(4*np.pi*f*t)*np.exp(-t*9))*np.exp(-t*dec)*np.minimum(1,t*300)
-if TOWN:
+MODE=json.load(open(D+'/script.json')).get('music')
+if MODE=='dark':
+    T=np.arange(N)/sr
+    bed+=.55*np.sin(2*np.pi*55*T+.8*np.sin(2*np.pi*.13*T))*(.7+.3*np.sin(2*np.pi*.09*T))+.3*np.sin(2*np.pi*58.3*T)+.2*np.sin(2*np.pi*82.4*T)*(.5+.5*np.sin(2*np.pi*.07*T))
+    w=rng.standard_normal(N);bed+=.5*np.convolve(w,np.ones(90)/90,'same')*(.6+.4*np.sin(2*np.pi*.11*T))
+    for i in range(int(N/sr/1.1)+1):
+        for o,g in((0,1.0),(.2,.6)):t=np.arange(int(.22*sr))/sr;add(bed,i*1.1+o,g*np.sin(2*np.pi*(46*t+2*(1-np.exp(-t*25))))*np.exp(-t*16))
+    for i,f in enumerate([622.3,587.3,466.2,554.4]*4):add(bed,2+i*3.7,.16*pl(f,2.4,1.6))
+elif TOWN:
     q=60/108;CT=[(130.8,[523.3,659.3,784]),(110,[440,523.3,659.3]),(87.3,[349.2,440,523.3]),(98,[392,493.9,587.3])]
     for i in range(int(N/sr/q)+1):
         B,A=CT[(i//4)%4];add(bed,i*q,.9*pl(B*(1 if i%2==0 else 1.5),.5,5))
@@ -30,6 +38,8 @@ for x in json.load(open(D+'/script.json')).get('sfx',[]):
     s=L[x['line']]['start']+x['at']
     if x['kind']=='hit':t=np.arange(int(.08*sr))/sr;add(fx,s,.22*rng.standard_normal(len(t))*np.exp(-t*55))
     if x['kind']=='ding':add(fx,s,.8*pl(1318.5,1.2,4));add(fx,s+.09,.8*pl(1760,1.3,3.5))
+    if x['kind']=='knock':t=np.arange(int(.2*sr))/sr;add(fx,s,1.5*(np.sin(2*np.pi*(95*t+3*(1-np.exp(-t*60))))*np.exp(-t*26)+.25*rng.standard_normal(len(t))*np.exp(-t*90)))
+    if x['kind']=='sting':t=np.arange(int(1.6*sr))/sr;add(fx,s,.22*sum(np.sin(2*np.pi*f*t*(1+.004*np.sin(37*t))) for f in(311,329.6,466,493.9,698))*np.exp(-t*1.9)*np.minimum(1,t*60))
     if x['kind']=='rise':t=np.arange(int(.8*sr))/sr;add(fx,s,.13*np.sign(np.sin(2*np.pi*(200*t+350*t*t)))*np.exp(-t*2))
 env=np.convolve(abs(v),np.ones(4800)/4800,'same');duck=1-.45*np.clip(env/.05,0,1)
 o=v/abs(v).max()*.85+bed*.12*duck+fx*.6;f=int(.4*sr);o[-f:]*=np.linspace(1,0,f);sf.write(D+'/mix.wav',o/max(1,abs(o).max()/.95),sr)

@@ -15,7 +15,9 @@
 New episodes use this style. The two sections after it are earlier styles, kept for reference.
 - Each episode explains one SCP anomaly through one recurring worker, who narrates in the first person ("My job tonight: guard this door"). Mix shots through his eyes (hands, flashlight, clipboard) with shots of him reacting. He is a nervous, dry-humoured night-shift containment worker: grey uniform, orange safety vest, cap, ID badge. Same look and voice every time.
 - Use the 3D block engine (`tools/town.mjs`, model `episodes/003-town-levels/scene.mjs`) with darker sets: concrete corridors, containment doors, warning signs, flashlight. Keep pictures readable on a phone.
-- Shape: his task and one strange rule in the first three seconds; what the anomaly does; the moment something goes wrong; an ending that lands. Finish with one question. 40 to 70 seconds.
+- Shape: his task and one strange rule in the first three seconds; what the anomaly does; the moment something goes wrong; an ending that lands. Finish with one question.
+- Explain it so someone who has never heard of SCP can follow (the owner asked for this): one line on what the Foundation is, the number and nickname, what its class means in plain words, what it looks like, what it does, what was tried, and how it is contained. 70 to 100 seconds. Plain words, one idea per sentence.
+- Dark scenes must still be readable on a phone: check the contact sheet for faces and key objects that are too dim.
 - Stay true to the article: number, name, abilities and rules must match it. Confirm them in the article itself where reachable, otherwise in two independent sources. The worker and his shift are our own fiction; do not present them as part of the article.
 - Suspense, not gore. No suicide, self-harm, abuse, torture or sexual themes; skip articles built on them. General audience, never aimed at children.
 
@@ -60,6 +62,7 @@ New episodes use this style. The two sections after it are earlier styles, kept 
 | 001b | Doodle remake of 001 | Same as 001 |
 | 002 | How Pac-Man's four ghosts hunt | Red targets you, pink aims 4 tiles ahead, blue uses red's position, orange retreats to his corner within about 8 tiles |
 | 003 | In this town, everyone has a level (3D story) | Fiction: the number counts lies told. Unfinished: final render stopped by the owner, never posted |
+| 004 | SCP-087 The Stairwell (first SCP story, model for the rest) | Article by Zaeyde: 13 steps then a landing, light above 75 watts does not help, child's cries about 200 m down never get closer, face with no pupils, nostrils or mouth, four explorations, two weeks of knocking, door padded. The guard and the ending are ours |
 
 ## Editing the owner's own clips
 - `tools/setup-listen.sh` once, then `.cache/venv/bin/python tools/listen.py <clip> <output folder>` writes `words.json` (each word with start and end), `transcript.txt` and `captions.srt`. English only, runs on this machine, sends the audio nowhere.
