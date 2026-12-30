@@ -1,0 +1,238 @@
+{
+ "voice": "st:5",
+ "title": "SCP-426: I am a toaster",
+ "music": "dark",
+ "credit": "Based on \"SCP-426\" by Flah, from the SCP Wiki: https://scpwiki.com/scp-426 (CC BY-SA 3.0). Content relating to the SCP Foundation is licensed under Creative Commons Sharealike 3.0 and all concepts originate from https://scpwiki.com and its authors. This video, being derived from this content, is hereby also released under Creative Commons Sharealike 3.0.",
+ "lines": [
+  {
+   "id": "a",
+   "say": "Hello.[0.35] I am a *toaster*.",
+   "speed": 1.06,
+   "pause": 0.75
+  },
+  {
+   "id": "a",
+   "say": "Sorry,[0.15] I'm really the *guard*.[0.5] But this is the *only* way anyone can talk about me.",
+   "speed": 1.16,
+   "pause": 0.5,
+   "caption": "Sorry, I'm really the guard. | But this is the only way | anyone can talk about me."
+  },
+  {
+   "id": "b",
+   "say": "I work at the S C P *Foundation*.[0.4] We lock up *impossible* things,[0.25] like me.",
+   "speed": 1.18,
+   "pause": 0.35,
+   "caption": "I work at the SCP Foundation. | We lock up impossible things, | like me."
+  },
+  {
+   "id": "c",
+   "say": "I look like a *normal* toaster.[0.3] I even make *great* toast!",
+   "speed": 1.16,
+   "pause": 0.55,
+   "caption": "I look like a normal toaster. | I even make great toast!"
+  },
+  {
+   "id": "d",
+   "say": "But when you try to talk *about* me,[0.25] you say *I*,[0.12] as if *you* were the toaster.",
+   "speed": 1.14,
+   "pause": 0.4,
+   "caption": "But when you try | to talk about me, | you say “I”, | as if you were the toaster."
+  },
+  {
+   "id": "d",
+   "say": "You can't *stop* it,[0.12] and most people don't even *notice*.",
+   "speed": 1.18,
+   "pause": 0.6,
+   "caption": "You can't stop it, | and most people | don't even notice."
+  },
+  {
+   "id": "e",
+   "say": "My class is *Euclid*.[0.3] That means nobody really *understands* me.[0.65] Story of my *life*.",
+   "speed": 1.16,
+   "pause": 0.55,
+   "caption": "My class is Euclid. | That means nobody | really understands me. | Story of my life."
+  },
+  {
+   "id": "f",
+   "say": "They asked one man what was behind my door.[0.45] He said,[0.2] I'm probably some *huge* monster!",
+   "speed": 1.18,
+   "pause": 0.5,
+   "caption": "They asked one man | what was behind my door. | He said, “I'm probably | some huge monster!”"
+  },
+  {
+   "id": "f",
+   "say": "They showed another man a tiny *screw* from my side.[0.35] He called it,[0.3] *my* screw.",
+   "speed": 1.16,
+   "pause": 0.7,
+   "caption": "They showed another man | a tiny screw from my side. | He called it “my screw.”"
+  },
+  {
+   "id": "g",
+   "say": "That part is *funny*.[0.75] The next part is *not*.",
+   "speed": 1.08,
+   "pause": 0.7
+  },
+  {
+   "id": "h",
+   "say": "Stay close to me for two *months*,[0.3] and you start to believe you *are* a toaster.",
+   "speed": 1.08,
+   "pause": 0.55,
+   "caption": "Stay close to me | for two months, | and you start to believe | you are a toaster."
+  },
+  {
+   "id": "i",
+   "say": "One man only took forty-five *days*.[0.45] He put his arm around me,[0.15] and said we were *brothers*.",
+   "speed": 1.14,
+   "pause": 0.6,
+   "caption": "One man only took | forty-five days. | He put his arm around me | and said we were brothers."
+  },
+  {
+   "id": "j",
+   "say": "Before that,[0.12] I was a *wedding* gift.[0.4] The grandpa put some bread in,[0.25] and waited a whole *week* for it to pop up.",
+   "speed": 1.18,
+   "pause": 0.6,
+   "caption": "Before that, | I was a wedding gift. | The grandpa put some bread in | and waited a whole week | for it to pop up."
+  },
+  {
+   "id": "k",
+   "say": "So now I live in a room with no *windows*,[0.3] and the sign on my door is a *lie*.",
+   "speed": 1.16,
+   "pause": 0.45,
+   "caption": "So now I live in a room | with no windows, | and the sign on my door | is a lie."
+  },
+  {
+   "id": "k",
+   "say": "The guards get *swapped* every month,[0.25] before I can get into their *heads*.",
+   "speed": 1.16,
+   "pause": 0.7,
+   "caption": "The guards get swapped | every month, | before I can get | into their heads."
+  },
+  {
+   "id": "l",
+   "say": "My swap is a *little* late.[0.5] But I feel *fine*!",
+   "speed": 1.1,
+   "pause": 0.8,
+   "caption": "My swap is a little late. | But I feel fine!"
+  },
+  {
+   "id": "l",
+   "say": "I feel *warm*.",
+   "speed": 0.98,
+   "pause": 0.9
+  },
+  {
+   "id": "m",
+   "say": "So,[0.25] do you want your toast *light*,[0.2] or *dark*?",
+   "speed": 1.04,
+   "pause": 0.5,
+   "caption": "So, do you want your toast | light or dark?"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "ding",
+   "line": 0,
+   "at": 0.85
+  },
+  {
+   "kind": "hit",
+   "line": 1,
+   "at": 0.75
+  },
+  {
+   "kind": "hit",
+   "line": 1,
+   "at": 2.1
+  },
+  {
+   "kind": "hit",
+   "line": 2,
+   "at": 3.6
+  },
+  {
+   "kind": "ding",
+   "line": 3,
+   "at": 2.3
+  },
+  {
+   "kind": "hit",
+   "line": 4,
+   "at": 1.5
+  },
+  {
+   "kind": "hit",
+   "line": 6,
+   "at": 0.5
+  },
+  {
+   "kind": "hit",
+   "line": 7,
+   "at": 2.5
+  },
+  {
+   "kind": "hit",
+   "line": 8,
+   "at": 2.8
+  },
+  {
+   "kind": "sting",
+   "line": 9,
+   "at": 1.7
+  },
+  {
+   "kind": "rise",
+   "line": 10,
+   "at": 0.2
+  },
+  {
+   "kind": "hit",
+   "line": 10,
+   "at": 3.0
+  },
+  {
+   "kind": "hit",
+   "line": 11,
+   "at": 0.8
+  },
+  {
+   "kind": "hit",
+   "line": 11,
+   "at": 3.45
+  },
+  {
+   "kind": "hit",
+   "line": 12,
+   "at": 1.0
+  },
+  {
+   "kind": "hit",
+   "line": 13,
+   "at": 0.85
+  },
+  {
+   "kind": "hit",
+   "line": 14,
+   "at": 0.55
+  },
+  {
+   "kind": "sting",
+   "line": 15,
+   "at": 0.9
+  },
+  {
+   "kind": "rise",
+   "line": 16,
+   "at": 0.0
+  },
+  {
+   "kind": "ding",
+   "line": 17,
+   "at": 1.8
+  },
+  {
+   "kind": "hit",
+   "line": 17,
+   "at": 2.05
+  }
+ ]
+}
