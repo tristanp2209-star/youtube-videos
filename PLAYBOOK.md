@@ -57,6 +57,11 @@ New episodes use this style. The two sections after it are earlier styles, kept 
 ## Voice (channel owner wants more emotion)
 - The owner called the first SCP narration "a little dry and bland" and the captions' grammar poor (29 Dec 2026). So: full, natural sentences, never clipped fragments; the worker reacts, jokes and worries; and each line is acted with `pitch`, `range`, `gain`, `speed` and `pause` (see the top of `tools/voice.py`). Lively lines go up and louder, scary lines slower, lower and quieter.
 - Voices: Kokoro names, or `st:5` to `st:9` for the male Supertonic voices. The owner chose `"voice": "st:5"` for the worker (29 Dec 2026): always use it for him, with `pitch` 0 and `range` 1.
+- The owner likes voice `st:5` but asked for work on "what words are emphasised and when you take sentence breaks" (30 Dec 2026). So mark EVERY line in `say`: `*word*` stresses a word, `[0.5]` pauses that many seconds after the word before it. `tools/act.py` speaks each marked line six times and keeps the best take.
+  - Stress one word per phrase, two at most: the new or surprising one (*eight* feet, *not* a birthday card, a *bag*). Never stress filler words, and do not repeat the stress on a word already said unless it is the joke.
+  - Pauses differ by meaning: 0.1-0.15 light beat in a list, 0.3 between clauses, 0.45-0.55 after an ordinary sentence, 0.7-1.0 before or after a punchline or scare. Never the same pause three times in a row. Run on quickly where he is panicking.
+  - Never write words in capitals in `say`: the voice spells them out. Read every line aloud in your head first.
+  - `voice.py` prints a report per line: `heard` should be 1.0 (spelled-out names like S C P can lower it), `missed` must be empty, and for `joined` listen back with `act.hear`. Reword a line that fails.
 - Captions show whole phrases with correct grammar and punctuation. Read every phrase break; where one is awkward, set it yourself with `|` in `caption`. Run `tools/setup-listen.sh` before building: `build.sh` then times each caption word from the real speech (`tools/align.py`).
 - Earlier styles used `"voice": "am_fenrir"`. It had a wider pitch range than the first voice (13.4 against 11.7 semitones).
 - Write lines to be performed: short exclamations, questions, and a pause (`...`) before a reveal.
