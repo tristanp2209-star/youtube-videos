@@ -6,7 +6,8 @@ import re,difflib,numpy as np
 from pathlib import Path
 SR=24000;H=240;TAKES=6;PAUSE={',':.15,';':.25,':':.3,'.':.42,'!':.45,'?':.5,'…':.6}
 A=Path(__file__).resolve().parent.parent/'.cache/asr';M=A/'sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8';_r=None
-NUM={str(i):x for i,x in enumerate('zero one two three four five six seven eight nine ten'.split())}
+_o='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split();_t='twenty thirty forty fifty sixty seventy eighty ninety'.split()
+NUM={str(i):_o[i] if i<20 else _t[i//10-2]+(_o[i%10] if i%10 else '') for i in range(100)}
 def norm(s):s=re.sub(r'[^a-z0-9]','',s.lower());return NUM.get(s,s)
 def parse(say):
     """-> words [text], stressed set, {word index: pause after it}"""
@@ -31,7 +32,11 @@ def hear(a):
     for k,t in zip(s.result.tokens,s.result.timestamps):
         if k[0] in ' \u2581' or not o:o.append([k.strip(' \u2581'),t-.3])
         else:o[-1][0]+=k
-    return [x for x in o if norm(x[0])]
+    r=[]
+    for x,t in o:  # the recogniser writes "87%" for "eighty-seven percent"
+        if re.fullmatch(r'\d+%\W*',x):r+=[[x.split('%')[0],t],['percent',t+.55]]
+        else:r.append([x,t])
+    return [x for x in r if norm(x[0])]
 def rms(a):
     n=len(a)//H;return 20*np.log10(np.sqrt((a[:n*H].reshape(n,H)**2).mean(1))+1e-5)
 def starts(w,a):

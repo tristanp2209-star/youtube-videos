@@ -1,0 +1,228 @@
+{
+ "voice": "st:5",
+ "title": "SCP-682: do NOT talk to the lizard",
+ "music": "dark",
+ "credit": "Based on \"SCP-682\" by Dr Gears and Epic Phail Spy, from the SCP Wiki: https://scpwiki.com/scp-682 (CC BY-SA 3.0). Content relating to the SCP Foundation is licensed under Creative Commons Sharealike 3.0 and all concepts originate from https://scpwiki.com and its authors. This video, being derived from this content, is hereby also released under Creative Commons Sharealike 3.0.",
+ "lines": [
+  {
+   "id": "a",
+   "say": "My job tonight is *simple*.[0.4] Do *not* talk to the lizard.",
+   "speed": 1.1,
+   "pause": 0.55,
+   "caption": "My job tonight is simple. | Do not talk to the lizard."
+  },
+  {
+   "id": "a",
+   "say": "Not one *word*.[0.3] Not even *hello*.",
+   "speed": 1.12,
+   "pause": 0.6,
+   "caption": "Not one word. | Not even hello."
+  },
+  {
+   "id": "b",
+   "say": "I work for the S C P *Foundation*.[0.4] We lock up things that should *not* exist,[0.2] and this one is S C P six eight two.",
+   "speed": 1.2,
+   "pause": 0.35,
+   "caption": "I work for the SCP Foundation. | We lock up things | that should not exist, | and this one is SCP-682."
+  },
+  {
+   "id": "c",
+   "say": "People call it the *hard* to destroy reptile.[0.5] Trust me,[0.15] we have *tried*.",
+   "speed": 1.16,
+   "pause": 0.55,
+   "caption": "People call it the | hard-to-destroy reptile. | Trust me, we have tried."
+  },
+  {
+   "id": "c",
+   "say": "Most of our files say, *keep* it safe.[0.4] This one says, *destroy* it,[0.15] as soon as possible.",
+   "speed": 1.18,
+   "pause": 0.6,
+   "caption": "Most of our files | say, “Keep it safe.” | This one says, “Destroy it | as soon as possible.”"
+  },
+  {
+   "id": "d",
+   "say": "The problem is,[0.2] it *heals*.[0.5] One time,[0.12] eighty-seven percent of it was *gone*.",
+   "speed": 1.14,
+   "pause": 0.75,
+   "caption": "The problem is, it heals. | One time, | eighty-seven percent of it | was gone."
+  },
+  {
+   "id": "d",
+   "say": "It was *still* walking.[0.4] And *talking*!",
+   "speed": 1.12,
+   "pause": 0.6
+  },
+  {
+   "id": "e",
+   "say": "Once, they turned more than *half* of it into crystal.[0.3] Then the crystal *exploded*!",
+   "speed": 1.18,
+   "pause": 0.7,
+   "caption": "Once, they turned | more than half of it | into crystal. | Then the crystal exploded!"
+  },
+  {
+   "id": "e",
+   "say": "It just grew *back*.[0.4] Then it promised to *eat* everyone who helped.",
+   "speed": 1.12,
+   "pause": 0.55,
+   "caption": "It just grew back. | Then it promised to eat | everyone who helped."
+  },
+  {
+   "id": "f",
+   "say": "Oh,[0.15] and it's very *smart*,[0.3] and it hates *everything* that's alive.",
+   "speed": 1.14,
+   "pause": 0.5,
+   "caption": "Oh, and it's very smart, | and it hates everything | that's alive."
+  },
+  {
+   "id": "g",
+   "say": "So we keep it in a steel tank,[0.25] filled with *acid*.[0.55] That doesn't *kill* it.[0.35] It just keeps it *busy*.",
+   "speed": 1.16,
+   "pause": 0.6,
+   "caption": "So we keep it | in a steel tank | filled with acid. | That doesn't kill it. | It just keeps it busy."
+  },
+  {
+   "id": "h",
+   "say": "It has tried to escape *seventeen* times.[0.5] *Six* times,[0.2] it got *out*.",
+   "speed": 1.12,
+   "pause": 0.55,
+   "caption": "It has tried to escape | seventeen times. | Six times, it got out."
+  },
+  {
+   "id": "h",
+   "say": "So we call it Keter class.[0.3] That means,[0.12] *really* hard to keep locked up.",
+   "speed": 1.18,
+   "pause": 0.7,
+   "caption": "So we call it Keter class. | That means really hard | to keep locked up."
+  },
+  {
+   "id": "i",
+   "say": "Anyway,[0.2] tonight was nice and *quiet*.[0.6] Then,[0.25] the lizard *sneezed*.",
+   "speed": 1.08,
+   "pause": 0.8,
+   "caption": "Anyway, tonight was | nice and quiet. | Then the lizard sneezed."
+  },
+  {
+   "id": "i",
+   "say": "And I said,[0.45] *bless* you.",
+   "speed": 1.02,
+   "pause": 1.1,
+   "caption": "And I said, “Bless you.”"
+  },
+  {
+   "id": "j",
+   "say": "It *opened* its eyes.[0.5] And it read my *name* badge.",
+   "speed": 1.02,
+   "pause": 0.8,
+   "caption": "It opened its eyes. | And it read my name badge."
+  },
+  {
+   "id": "k",
+   "say": "So,[0.3] do I say *sorry*,[0.25] or do I *run*?",
+   "speed": 1.06,
+   "pause": 0.5,
+   "caption": "So, do I say sorry, | or do I run?"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "hit",
+   "line": 0,
+   "at": 2.0
+  },
+  {
+   "kind": "sting",
+   "line": 2,
+   "at": 4.8
+  },
+  {
+   "kind": "hit",
+   "line": 4,
+   "at": 2.9
+  },
+  {
+   "kind": "hit",
+   "line": 5,
+   "at": 2.2
+  },
+  {
+   "kind": "hit",
+   "line": 6,
+   "at": 1.45
+  },
+  {
+   "kind": "rise",
+   "line": 7,
+   "at": 0.2
+  },
+  {
+   "kind": "sting",
+   "line": 7,
+   "at": 2.52
+  },
+  {
+   "kind": "hit",
+   "line": 8,
+   "at": 1.7
+  },
+  {
+   "kind": "hit",
+   "line": 9,
+   "at": 1.75
+  },
+  {
+   "kind": "hit",
+   "line": 9,
+   "at": 2.4
+  },
+  {
+   "kind": "hit",
+   "line": 10,
+   "at": 1.65
+  },
+  {
+   "kind": "rise",
+   "line": 11,
+   "at": 0.1
+  },
+  {
+   "kind": "hit",
+   "line": 11,
+   "at": 1.3
+  },
+  {
+   "kind": "hit",
+   "line": 11,
+   "at": 2.65
+  },
+  {
+   "kind": "hit",
+   "line": 12,
+   "at": 0.7
+  },
+  {
+   "kind": "sting",
+   "line": 13,
+   "at": 3.35
+  },
+  {
+   "kind": "hit",
+   "line": 14,
+   "at": 0.6
+  },
+  {
+   "kind": "rise",
+   "line": 15,
+   "at": 0.0
+  },
+  {
+   "kind": "sting",
+   "line": 15,
+   "at": 1.4
+  },
+  {
+   "kind": "hit",
+   "line": 16,
+   "at": 1.75
+  }
+ ]
+}
