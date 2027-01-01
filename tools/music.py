@@ -28,6 +28,10 @@ else:
       if i%2:add(bed,i*b,.3*rng.standard_normal(len(t))*np.exp(-t*28))
       for k in(0,1):add(bed,(i+k/2)*b,.4*sq(B,.2,8))
       for k in range(4):add(bed,(i+k/4)*b,.13*sq(A[(i+k)%4]*2,.1,18))
+hu=json.load(open(D+'/script.json')).get('hush')  # [first line, last line]: music drops to a low hum there
+if hu:
+    T=np.arange(N)/sr;a,z=L[hu[0]]['start']-.3,L[hu[1]]['start']+1.6;k=np.clip((T-a)/.4,0,1)*np.clip((z-T)/.5,0,1)
+    bed=bed*(1-.94*k)+k*(.8*np.sin(2*np.pi*55*T+.8*np.sin(2*np.pi*.13*T))+.45*np.sin(2*np.pi*82.4*T)*(.6+.4*np.sin(2*np.pi*.3*T)))
 prev=None
 for l in L:
     if prev and l['id']!=prev:
@@ -38,6 +42,8 @@ for x in json.load(open(D+'/script.json')).get('sfx',[]):
     s=L[x['line']]['start']+x['at']
     if x['kind']=='hit':t=np.arange(int(.08*sr))/sr;add(fx,s,.22*rng.standard_normal(len(t))*np.exp(-t*55))
     if x['kind']=='ding':add(fx,s,.8*pl(1318.5,1.2,4));add(fx,s+.09,.8*pl(1760,1.3,3.5))
+    if x['kind']=='clink':
+        for j,(f,o) in enumerate(((3150,0),(4270,.05),(3720,.11))):t=np.arange(int(.35*sr))/sr;add(fx,s+o,(.5-.1*j)*(np.sin(2*np.pi*f*t)+.5*np.sin(2*np.pi*f*1.53*t))*np.exp(-t*17)*np.minimum(1,t*900))
     if x['kind']=='knock':t=np.arange(int(.2*sr))/sr;add(fx,s,1.5*(np.sin(2*np.pi*(95*t+3*(1-np.exp(-t*60))))*np.exp(-t*26)+.25*rng.standard_normal(len(t))*np.exp(-t*90)))
     if x['kind']=='sting':t=np.arange(int(1.6*sr))/sr;add(fx,s,.22*sum(np.sin(2*np.pi*f*t*(1+.004*np.sin(37*t))) for f in(311,329.6,466,493.9,698))*np.exp(-t*1.9)*np.minimum(1,t*60))
     if x['kind']=='rise':t=np.arange(int(.8*sr))/sr;add(fx,s,.13*np.sign(np.sin(2*np.pi*(200*t+350*t*t)))*np.exp(-t*2))
