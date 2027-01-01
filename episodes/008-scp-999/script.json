@@ -1,0 +1,268 @@
+{
+ "voice": "st:5",
+ "title": "SCP-999 made the killer lizard giggle",
+ "music": "town",
+ "hush": [
+  10,
+  10
+ ],
+ "credit": "Based on \"SCP-999\" by ProfSnider, from the SCP Wiki: https://scpwiki.com/scp-999 (CC BY-SA 3.0). Content relating to the SCP Foundation is licensed under Creative Commons Sharealike 3.0 and all concepts originate from https://scpwiki.com and its authors. This video, being derived from this content, is hereby also released under Creative Commons Sharealike 3.0.",
+ "lines": [
+  {
+   "id": "a",
+   "say": "Tonight,[0.15] a monster *tickled* me.[0.4] And it did *not* stop when I asked.",
+   "speed": 1.12,
+   "pause": 0.6,
+   "caption": "Tonight, a monster | tickled me. | And it did not stop | when I asked."
+  },
+  {
+   "id": "b",
+   "say": "I work for the S C P *Foundation*.[0.35] We lock up *strange* things,[0.2] and this one is S C P nine nine nine.",
+   "speed": 1.2,
+   "pause": 0.4,
+   "caption": "I work for the SCP Foundation. | We lock up strange things, | and this one is SCP-999."
+  },
+  {
+   "id": "c",
+   "say": "People call it the *tickle* monster.[0.45] It's a big blob of *orange* slime.",
+   "speed": 1.16,
+   "pause": 0.45,
+   "caption": "People call it | the tickle monster. | It's a big blob | of orange slime."
+  },
+  {
+   "id": "d",
+   "say": "It feels like *peanut* butter,[0.3] and it acts like a *puppy*.",
+   "speed": 1.14,
+   "pause": 0.6,
+   "caption": "It feels like peanut butter, | and it acts like a puppy."
+  },
+  {
+   "id": "e",
+   "say": "Its file says, *safe* class.[0.35] That just means,[0.12] it's *easy* to keep.",
+   "speed": 1.16,
+   "pause": 0.4,
+   "caption": "Its file says, “Safe class.” | That just means | it's easy to keep."
+  },
+  {
+   "id": "f",
+   "say": "All day long,[0.2] it *wanders* around the building,[0.2] looking for somebody *sad*.",
+   "speed": 1.14,
+   "pause": 0.5,
+   "caption": "All day long, it wanders | around the building, | looking for somebody sad."
+  },
+  {
+   "id": "g",
+   "say": "If you *touch* it,[0.2] you feel *happy*.[0.45] It even *smells* like something you love.",
+   "speed": 1.14,
+   "pause": 0.4,
+   "caption": "If you touch it, | you feel happy. | It even smells like | something you love."
+  },
+  {
+   "id": "h",
+   "say": "For me,[0.3] that's *bacon*.",
+   "speed": 1.06,
+   "pause": 0.65,
+   "caption": "For me, that's bacon."
+  },
+  {
+   "id": "i",
+   "say": "It only eats *candy*.[0.35] But *never* give it soda.",
+   "speed": 1.15,
+   "pause": 0.5,
+   "caption": "It only eats candy. | But never give it soda."
+  },
+  {
+   "id": "j",
+   "say": "Somebody *did*,[0.25] and it bounced off the walls,[0.12] for *half* an hour.",
+   "speed": 1.18,
+   "pause": 0.7,
+   "caption": "Somebody did, | and it bounced off the walls | for half an hour."
+  },
+  {
+   "id": "k",
+   "say": "Then,[0.2] we put it in a room with the *lizard*.[0.45] The one that hates *everything* alive.",
+   "speed": 1.1,
+   "pause": 0.45,
+   "caption": "Then we put it in a room | with the lizard. | The one that hates | everything alive."
+  },
+  {
+   "id": "l",
+   "say": "The lizard *stepped* on it.[0.7] And then,[0.3] the lizard *giggled*.",
+   "speed": 1.05,
+   "pause": 0.6,
+   "caption": "The lizard stepped on it. | And then, | the lizard giggled."
+  },
+  {
+   "id": "m",
+   "say": "It rolled around on its *back*,[0.2] yelling,[0.15] no *tickling*!",
+   "speed": 1.2,
+   "pause": 0.6,
+   "caption": "It rolled around | on its back, yelling, | “No tickling!”"
+  },
+  {
+   "id": "n",
+   "say": "It fell asleep,[0.2] *smiling*.[0.5] So we took the blob away.[0.45] *Big* mistake.",
+   "speed": 1.08,
+   "pause": 0.45,
+   "caption": "It fell asleep, smiling. | So we took the blob away. | Big mistake."
+  },
+  {
+   "id": "o",
+   "say": "The lizard woke up,[0.2] *laughing*,[0.25] and broke *out*.",
+   "speed": 1.12,
+   "pause": 0.65,
+   "caption": "The lizard woke up laughing, | and broke out."
+  },
+  {
+   "id": "p",
+   "say": "And now,[0.15] the blob wants to play with it *again*.[0.45] *Guess* who has to open the door.",
+   "speed": 1.12,
+   "pause": 0.7,
+   "caption": "And now the blob wants | to play with it again. | Guess who has to | open the door."
+  },
+  {
+   "id": "q",
+   "say": "So,[0.25] would *you* let it tickle you?",
+   "speed": 1.1,
+   "pause": 1.0,
+   "caption": "So, would you | let it tickle you?"
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "hit",
+   "line": 0,
+   "at": 0.1
+  },
+  {
+   "kind": "hit",
+   "line": 0,
+   "at": 2.52
+  },
+  {
+   "kind": "ding",
+   "line": 1,
+   "at": 3.6
+  },
+  {
+   "kind": "hit",
+   "line": 2,
+   "at": 0.3
+  },
+  {
+   "kind": "hit",
+   "line": 3,
+   "at": 0.45
+  },
+  {
+   "kind": "ding",
+   "line": 3,
+   "at": 1.95
+  },
+  {
+   "kind": "hit",
+   "line": 4,
+   "at": 0.3
+  },
+  {
+   "kind": "ding",
+   "line": 5,
+   "at": 3.52
+  },
+  {
+   "kind": "ding",
+   "line": 6,
+   "at": 0.75
+  },
+  {
+   "kind": "ding",
+   "line": 7,
+   "at": 0.4
+  },
+  {
+   "kind": "hit",
+   "line": 8,
+   "at": 1.52
+  },
+  {
+   "kind": "rise",
+   "line": 9,
+   "at": 0.45
+  },
+  {
+   "kind": "knock",
+   "line": 9,
+   "at": 0.85
+  },
+  {
+   "kind": "knock",
+   "line": 9,
+   "at": 1.3
+  },
+  {
+   "kind": "knock",
+   "line": 9,
+   "at": 1.75
+  },
+  {
+   "kind": "knock",
+   "line": 9,
+   "at": 2.2
+  },
+  {
+   "kind": "knock",
+   "line": 9,
+   "at": 2.65
+  },
+  {
+   "kind": "sting",
+   "line": 10,
+   "at": 2.42
+  },
+  {
+   "kind": "knock",
+   "line": 11,
+   "at": 0.55
+  },
+  {
+   "kind": "ding",
+   "line": 11,
+   "at": 2.69
+  },
+  {
+   "kind": "hit",
+   "line": 12,
+   "at": 1.35
+  },
+  {
+   "kind": "sting",
+   "line": 13,
+   "at": 3.69
+  },
+  {
+   "kind": "sting",
+   "line": 14,
+   "at": 0.0
+  },
+  {
+   "kind": "hit",
+   "line": 14,
+   "at": 1.62
+  },
+  {
+   "kind": "ding",
+   "line": 15,
+   "at": 0.5
+  },
+  {
+   "kind": "hit",
+   "line": 15,
+   "at": 3.32
+  },
+  {
+   "kind": "ding",
+   "line": 16,
+   "at": 0.75
+  }
+ ]
+}
