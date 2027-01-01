@@ -80,10 +80,10 @@ A(w(13,4),AR([0,5,10.4],[0,4.9,9.4],[0,3.9,0],[0,3.9,0],58,(u,t)=>{lz(2,-10,-.1,
 A(w(13,10),AR([.6,5,6.6],[.2,4.9,4],[0,3.3,-3],[0,3.4,-3],56,(u,t)=>lz(0,-6.2,0,'idle',t,{y:0,jaw:.05,eye:u>.3?cl01((u-.3)/.12):0}),{on:()=>{}}));
 // o breaks out
 A(at(14),Q('arena',ALARM,[2.4,3.2,10],[.8,3.4,8.4],[0,4.4,0],[0,4.5,0],60,(u,t)=>lz(0,-4.4,.05,'idle',t,{jaw:.55+.4*Math.sin(t*19),tilt:-.22}),{sh:.03,on:(u,t)=>ha(u+.2,t,4,RED)}));
-A(w(14,5,-.1),Q('vault',ALARM,[0,4,12.4],[0,3.8,13],[0,3.6,-10],[0,3.4,-8],62,(u,t,k,q)=>{lz(0,lerp(-20,-3.4,cl01(u/q.d)),0,'run',t,{jaw:.5+.4*Math.sin(t*12)});P(me,-2.1,2.2+u*1.2,0,'run','shock',t);P(co,2.2,1.6+u*1.2,0,'run','shock',t)},{sh:.04}));
+A(w(14,5,-.1),Q('vault',ALARM,[0,4,12.4],[0,3.8,13],[0,3.6,-10],[0,3.4,-8],62,(u,t,k,q)=>{lz(1.3,lerp(-16,-2.6,cl01(u/q.d)),-.05,'run',t,{jaw:.5+.4*Math.sin(t*12)});P(me,-2.1,2.2+u*1.2,0,'run','shock',t);},{sh:.04}));
 // p again
 A(at(15),PN([-1.2,4,9.6],[-.6,3.8,8.6],[0,1.9,0],[0,1.9,0],58,(u,t)=>bl(0,0,'joy',t,{y:1.3*Math.abs(Math.sin(t*8)),arms:2,v:12}),{on:u=>tag('LIZARD! LIZARD!',0,5.9,0,(u-.5)/.2,'#fff',76)}));
-A(w(15,10),AR([.3,5.2,9.6],[0,5.1,8],[0,3.6,-1],[0,3.6,-1],58,(u,t)=>{arG.door.visible=true;P(me,-.9,-1.6,.1,'one','sweat',t,{look:.15*Math.sin(t*3)});me.RA.rotation.set(-.4,0,1.5);bl(1.7,-.4,'joy',t,{r:1.3,h:3.3,fy:.72,y:.4*Math.abs(Math.sin(t*9)),arms:2,as:.6})},{on:(u,t)=>label(u,1,'MY JOB. AGAIN.',300,130,YEL)}));
+A(w(15,10),AR([.3,5.2,9.6],[0,5.1,8],[0,3.6,-1],[0,3.6,-1],58,(u,t)=>{arG.door.visible=true;arG.dr.position.y=6;arG.ds.position.y=8.4;P(me,-.9,-1.6,.1,'one','sweat',t,{look:.15*Math.sin(t*3)});me.RA.rotation.set(-.4,0,1.5);bl(1.7,-.4,'joy',t,{r:1.3,h:3.3,fy:.72,y:.4*Math.abs(Math.sin(t*9)),arms:2,as:.6})}));
 // q question
 A(at(16,-.3),PN([0,4.6,10],[0,4.3,7.8],[0,1.9,0],[0,1.9,0],58,(u,t)=>{bl(0,0,u>1.5?'joy':'hi',t,{r:2.3,h:3.1,arms:1,y:.2*Math.abs(Math.sin(t*5))})},{on:u=>label(u,.75,'HUG IT?',330,190,YEL)}));
 }
